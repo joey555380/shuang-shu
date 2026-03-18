@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雙姝語錄轉生器 - 復健科學姊版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><span class="emoji">👯‍♀️</span> 雙姝語錄產生器</h1>
+            <p class="subtitle">將理性對話，轉生為「學姊式」情緒勒索語錄</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="input-text">輸入一句理性的話：</label>
+                <textarea id="input-text" placeholder="例如：我們需要改善流程"></textarea>
+            </div>
+
+            <div class="control-group">
+                <label for="aggression-level">火力全開程度：</label>
+                <input type="range" id="aggression-level" min="1" max="5" value="3">
+                <span id="level-display">Level 3: 望周知</span>
+            </div>
+
+            <button id="convert-btn">一鍵學姊化</button>
+
+            <div class="output-group">
+                <label for="output-text">轉換結果：</label>
+                <textarea id="output-text" readonly></textarea>
+                <button id="copy-btn">複製語錄</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>* 本工具僅供娛樂，切勿用於真實職場霸凌。請多指教（才怪）。</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
